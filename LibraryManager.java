@@ -10,6 +10,7 @@ public class LibraryManager {
         int choice;
 
         do {
+            // Displays the main menu options for the user
             showMenu();
             choice = getInt(input, 1, 7);
 

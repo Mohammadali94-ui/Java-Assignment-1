@@ -119,6 +119,7 @@ public class LibraryManager {
     }
 
     // Search by author
+    // Allows searching books by author name
     public static void searchByAuthor(Scanner input, ArrayList<Book> books) {
         System.out.println("\n--- Search by Author ---");
 

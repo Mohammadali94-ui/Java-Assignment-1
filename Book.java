@@ -1,3 +1,4 @@
+// Book class represents a library book with encapsulated fields
 public class Book {
 
     // Private fields (Encapsulation)

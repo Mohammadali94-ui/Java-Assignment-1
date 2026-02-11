@@ -223,6 +223,7 @@ public class LibraryManager {
     }
 
     // Simple sort by title
+    // Sorts books alphabetically by title
     public static void sortByTitle(ArrayList<Book> books) {
         for (int i = 0; i < books.size() - 1; i++) {
             for (int j = 0; j < books.size() - 1 - i; j++) {
